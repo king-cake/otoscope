@@ -6,6 +6,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.12.2] — 2026-12-19
+
+### Changed
+- Merged the latest upstream `main` (54e23a0): Gradle wrapper 9.9.3, Android Gradle Plugin and `actions/setup-java` updates. No functional changes to the app.
+- Repository cleanup: all earlier feature branches (Soulear, EarFairy, fullscreen UI, media capture, fixes) were already part of `main` and have been removed; `main` now carries the full history including NE3 support.
+- Added a tag-triggered release workflow that builds, signs and publishes the APK.
+
 ## [0.12.1] — 2026-11-23
 
 ### Changed

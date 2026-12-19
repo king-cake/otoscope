@@ -25,8 +25,8 @@ android {
         applicationId = "dev.rubec.otoscope"
         minSdk = 29
         targetSdk = 35
-        versionCode = 17
-        versionName = "0.12.1"
+        versionCode = 18
+        versionName = "0.12.2"
 
         vectorDrawables { useSupportLibrary = true }
     }
